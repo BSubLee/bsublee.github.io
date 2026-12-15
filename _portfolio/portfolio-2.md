@@ -10,7 +10,7 @@ Colibactin is a microbiome-derived genotoxin that damages the genomes of intesti
 
 ### My Contribution
 
-- Led the **computational and bioinformatic analyses** of the study, excluding AlphaFold-based structure prediction.
+- Led the **computational and bioinformatic analyses** of the study, excluding AlphaFold-based structure prediction and motif analysis.
 - Conducted large-scale sequence mining, sequence similarity network and biosynthetic gene cluster analyses, statistical characterization of domain architectures, and phylogenetic/cophylogenetic analyses to investigate the distribution and evolution of ClbB-type PKSs.
 
 
@@ -19,4 +19,4 @@ Colibactin is a microbiome-derived genotoxin that damages the genomes of intesti
 *Nature Communications*, 2026  
 Research Article
 
-DOI: [DOI](https://doi.org/)
+DOI: [DOI]([https://doi.org/](https://doi.org/10.1038/s41467-026-79503-8))
