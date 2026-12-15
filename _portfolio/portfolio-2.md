@@ -19,4 +19,4 @@ Colibactin is a microbiome-derived genotoxin that damages the genomes of intesti
 *Nature Communications*, 2026  
 Research Article
 
-DOI: [DOI]([https://doi.org/](https://doi.org/10.1038/s41467-026-79503-8))
+DOI: [DOI](https://doi.org/10.1038/s41467-026-79503-8)
