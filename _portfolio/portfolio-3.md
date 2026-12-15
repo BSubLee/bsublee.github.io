@@ -1,5 +1,5 @@
 ---
-title: Large-scale comparative transcriptomics reveals drivers of specialized metabolism in Actinomycetota"
+title: Large-scale comparative transcriptomics reveals drivers of specialized metabolism in Actinomycetota
 excerpt: "Research paper published at Genome Biology on 2026<br/><img src=''>"
 collection: portfolio
 ---
@@ -18,4 +18,4 @@ collection: portfolio
 *Genome Biology*, 2026  
 Research Article
 
-DOI: [DOI]([https://doi.org/10.1186/s13059-026-04378-3]))
+DOI: [DOI](https://doi.org/10.1186/s13059-026-04378-3)
